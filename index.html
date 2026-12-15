@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jui Peshave · Data Engineer & BI Developer</title>
+<meta name="claude:search" content="Personal portfolio of Jui Peshave, a data engineer and Power BI developer based in Pune. Covers AWS serverless pipelines, SQL, Python and dashboards, with project case studies, skills and contact details. Minimal, editorial look with a single flowing line in the hero.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F5F7;--ink:#17202B;--mute:#5B6773;--line:#D5DDE3;--teal:#1F6F78;--rose:#B5546B;--card:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171E;--ink:#E8EDF1;--mute:#98A4AF;--line:#26323D;--teal:#5FB4BD;--rose:#E08CA0;--card:#17212A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10171E;--ink:#E8EDF1;--mute:#98A4AF;--line:#26323D;--teal:#5FB4BD;--rose:#E08CA0;--card:#17212A;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Hanken Grotesk",system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:400;line-height:1.12;margin:0}
+a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+nav{display:flex;justify-content:space-between;padding:28px 0;font-size:15px}
+nav div{display:flex;gap:22px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.hero{padding:70px 0 40px}
+.hero h1{font-size:clamp(40px,8vw,76px);letter-spacing:-.02em;max-width:12em}
+.hero p{max-width:34em;color:var(--mute);font-size:19px;margin:26px 0 0}
+.curve{display:block;width:100%;height:auto;margin-top:34px}
+.curve path{fill:none;stroke:var(--teal);stroke-width:2;stroke-linecap:round;stroke-dasharray:1600;stroke-dashoffset:1600;animation:draw 2.8s ease-out .3s forwards}
+.curve path.b{stroke:var(--rose);stroke-width:1.2;opacity:.8;animation-delay:.7s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.curve path{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:28px}
+.lead{max-width:36em;font-size:19px}
+.lead p{margin:0 0 18px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px}
+.three h3{font-size:23px;margin-bottom:8px}
+.three p{margin:0;color:var(--mute)}
+.proj{display:grid;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+.card h3{font-size:25px;margin-bottom:6px}
+.card .tag{color:var(--teal);font-size:14px;font-weight:500;margin:0 0 12px}
+.card p{margin:0 0 10px}
+.card .st{color:var(--mute);font-size:14px;margin:12px 0 0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.skills h3{font-size:21px;margin-bottom:6px}
+.skills p{margin:0;color:var(--mute)}
+.job{display:grid;grid-template-columns:150px 1fr;gap:8px 28px;margin-bottom:34px}
+.job time{color:var(--mute);font-size:15px}
+.job h3{font-size:22px}
+.job ul{margin:10px 0 0;padding-left:18px;color:var(--mute)}
+.job li{margin-bottom:6px}
+@media(max-width:620px){.job{grid-template-columns:1fr}}
+.contact a.big{font-family:"Newsreader",Georgia,serif;font-size:clamp(26px,5vw,42px)}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><strong>Jui Peshave</strong><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#path">Path</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<h1>Hi, I’m Jui. I make messy data make sense.</h1>
+<p>I’m a data engineer and Power BI developer. I build the pipelines that move data reliably, and the dashboards people actually open on Monday morning.</p>
+<svg class="curve" viewBox="0 0 900 140" aria-hidden="true"><path d="M0 100 C 90 100, 110 20, 200 30 S 320 120, 420 90 S 560 10, 660 40 S 800 110, 900 60"/><path class="b" d="M0 112 C 100 112, 130 44, 220 54 S 340 128, 440 104 S 580 36, 680 62 S 810 118, 900 80"/></svg>
+</header>
+
+<section id="about">
+<h2>A little about me</h2>
+<div class="lead">
+<p>I’ve spent four years in data, starting with Power BI reports for a small team and growing into cloud pipelines and data models that other people build on. The part I enjoy most is the translation: sitting with someone who has a business question and turning it into something they can trust.</p>
+<p>Outside work, I dance. It taught me that rhythm and structure are what make something complicated look easy. I look for the same thing in a data model.</p>
+</div>
+</section>
+
+<section id="what">
+<h2>What I do</h2>
+<div class="three">
+<div><h3>Build pipelines</h3><p>Serverless workflows on AWS that take raw data in, clean it, and make it queryable, without servers to babysit.</p></div>
+<div><h3>Shape the data</h3><p>Star-schema models and well-tuned SQL, so reports stay fast and the numbers mean the same thing everywhere.</p></div>
+<div><h3>Tell the story</h3><p>Power BI dashboards with clear layouts and sensible DAX, designed for the person making the decision.</p></div>
+</div>
+</section>
+
+<section id="work">
+<h2>Selected work</h2>
+<div class="proj">
+<article class="card"><h3>IPL Analytics Dashboard</h3><p class="tag">Power BI · DAX · Power Query</p>
+<p>A star-schema model over ball-by-ball cricket data, with measures for batting, bowling and venue trends, and an executive-style one-page view.</p>
+<p class="st"><a href="#">Code and write-up on GitHub</a></p></article>
+<article class="card"><h3>Serverless Data Pipeline</h3><p class="tag">AWS · S3 · Lambda · Step Functions · Athena</p>
+<p>Ingest, transform and query public sports data end to end, orchestrated with Step Functions. Includes an architecture diagram and the full code.</p>
+<p class="st"><a href="#">Code and architecture on GitHub</a></p></article>
+<article class="card"><h3>SQL Case Studies</h3><p class="tag">SQL · CTEs · Window functions</p>
+<p>Hard questions, answered step by step: the query, the reasoning behind it, and what the result tells you.</p>
+<p class="st"><a href="#">Queries and write-ups on GitHub</a></p></article>
+<article class="card"><h3>Python ETL</h3><p class="tag">Python · Data cleaning</p>
+<p>A small, readable script that cleans raw files and loads them, feeding the pipeline above.</p>
+<p class="st"><a href="#">Code on GitHub</a></p></article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Tools I work with</h2>
+<div class="skills">
+<div><h3>Cloud and pipelines</h3><p>AWS S3, Lambda, Athena, Step Functions, EventBridge, CloudWatch. ETL and ELT, data integration.</p></div>
+<div><h3>SQL</h3><p>Complex joins, CTEs, window functions, query tuning, transformation.</p></div>
+<div><h3>Business intelligence</h3><p>Power BI, DAX, Power Query, Power BI Service. Qlik Sense and Tableau.</p></div>
+<div><h3>Modeling and Python</h3><p>Dimensional modeling, star schemas, data marts. Python for scripting and ETL.</p></div>
+</div>
+</section>
+
+<section id="path">
+<h2>Where I’ve worked</h2>
+<div class="job"><time>Mar 2024 – now</time><div><h3>Technical Consultant, Fujitsu Consulting India</h3>
+<ul>
+<li>Designed AWS pipelines for ingestion, processing and modeling, using Step Functions and Lambda for orchestration and Athena for querying.</li>
+<li>Delivered the Qlik Sense reporting layer on top of those workflows, giving business users one trusted view.</li>
+<li>Built Power BI dashboards used across Asia Pacific, by teams in places like Australia and the Philippines, with Power Query transformations and DAX calculations.</li>
+<li>Designed star-schema models and tuned SQL to make reports faster and easier to maintain.</li>
+</ul></div></div>
+<div class="job"><time>Mar 2022 – Aug 2023</time><div><h3>Junior Software Engineer, Teqfocus Solutions</h3>
+<ul>
+<li>Built Power BI reports for KPI tracking and improved report performance.</li>
+<li>Supported data preparation, laying the groundwork for later modeling and DAX work.</li>
+</ul></div></div>
+<div class="job"><time>2020 – 2022</time><div><h3>M.Sc. Computer Science, Savitribai Phule Pune University</h3>
+<ul><li>CGPA 8.4 / 10. Certified in Microsoft Power Platform Fundamentals (PL-900).</li></ul></div></div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Let’s talk</h2>
+<p class="lead">I’m open to data engineering and BI roles, in India or abroad. The quickest way to reach me is email.</p>
+<p><a class="big" href="mailto:juiipeshave@gmail.com">juiipeshave@gmail.com</a></p>
+<p><a href="tel:+917499879049">+91 74998 79049</a> · <a href="#">LinkedIn</a></p>
+</section>
+</div>
+<footer><div class="wrap">© 2026 Jui Peshave. Pune, India.</div></footer>
+</body>
+</html>
