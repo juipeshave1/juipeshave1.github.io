@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <title>Jui Peshave · Data Engineer & BI Developer</title>
 <meta name="claude:search" content="Personal portfolio of Jui Peshave, a data engineer and Power BI developer based in Pune. Covers AWS serverless pipelines, SQL, Python and dashboards, with project case studies, skills and contact details. Minimal, editorial look with a single flowing line in the hero.">
+<meta name="description" content="Jui Peshave is a data engineer and Power BI developer building AWS pipelines, SQL models and dashboards. Open to roles in India and abroad.">
+<meta property="og:title" content="Jui Peshave | Data Engineer & BI Developer">
+<meta property="og:description" content="AWS pipelines, SQL, Python and Power BI dashboards.">
+<meta name="theme-color" content="#F3F5F7">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -19,7 +23,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Hanken Grote
 h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:400;line-height:1.12;margin:0}
 a{color:inherit;text-decoration-color:var(--teal);text-underline-offset:4px}
 a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-nav{display:flex;justify-content:space-between;padding:28px 0;font-size:15px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px;position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+::selection{background:var(--teal);color:#fff}
 nav div{display:flex;gap:22px}
 nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
 .hero{padding:70px 0 40px}
@@ -54,6 +60,12 @@ h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:28px}
 @media(max-width:620px){.job{grid-template-columns:1fr}}
 .contact a.big{font-family:"Newsreader",Georgia,serif;font-size:clamp(26px,5vw,42px)}
 footer{padding:36px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:30px}
+.btn{background:var(--ink);color:var(--bg);padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:500;font-size:16px}
+.btn:hover{background:var(--teal);color:#fff}
+.card{transition:border-color .2s,transform .2s}.card:hover{border-color:var(--teal);transform:translateY(-2px)}
+.card .find{color:var(--ink);padding-left:14px;border-left:2px solid var(--rose);margin:16px 0 0}
+.links a{margin-right:22px}
 </style>
 </head>
 <body>
@@ -63,6 +75,7 @@ footer{padding:36px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid
 <header class="hero">
 <h1>Hi, I’m Jui. I make messy data make sense.</h1>
 <p>I’m a data engineer and Power BI developer. I build the pipelines that move data reliably, and the dashboards people actually open on Monday morning.</p>
+<div class="cta"><a class="btn" href="#work">See my work</a><a href="Jui_Peshave_Resume.pdf">Download resume</a></div>
 <svg class="curve" viewBox="0 0 900 140" aria-hidden="true"><path d="M0 100 C 90 100, 110 20, 200 30 S 320 120, 420 90 S 560 10, 660 40 S 800 110, 900 60"/><path class="b" d="M0 112 C 100 112, 130 44, 220 54 S 340 128, 440 104 S 580 36, 680 62 S 810 118, 900 80"/></svg>
 </header>
 
@@ -88,16 +101,20 @@ footer{padding:36px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid
 <div class="proj">
 <article class="card"><h3>IPL Analytics Dashboard</h3><p class="tag">Power BI · DAX · Power Query</p>
 <p>A star-schema model over ball-by-ball cricket data, with measures for batting, bowling and venue trends, and an executive-style one-page view.</p>
-<p class="st"><a href="#">Code and write-up on GitHub</a></p></article>
+<p class="find">What it found: scoring jumps to about 10 runs an over in the last five overs, against about 7.8 in the rest of the innings.</p>
+<p class="st"><a href="#">View on GitHub</a></p></article>
 <article class="card"><h3>Serverless Data Pipeline</h3><p class="tag">AWS · S3 · Lambda · Step Functions · Athena</p>
 <p>Ingest, transform and query public sports data end to end, orchestrated with Step Functions. Includes an architecture diagram and the full code.</p>
-<p class="st"><a href="#">Code and architecture on GitHub</a></p></article>
+<p class="find">Built around 260,920 deliveries from 1,095 matches, with validation, retries and a failure branch.</p>
+<p class="st"><a href="#">View on GitHub</a></p></article>
 <article class="card"><h3>SQL Case Studies</h3><p class="tag">SQL · CTEs · Window functions</p>
 <p>Hard questions, answered step by step: the query, the reasoning behind it, and what the result tells you.</p>
-<p class="st"><a href="#">Queries and write-ups on GitHub</a></p></article>
+<p class="find">What it found: the toss winner won 58% of matches in 2021 but only 44% in 2024.</p>
+<p class="st"><a href="#">View on GitHub</a></p></article>
 <article class="card"><h3>Python ETL</h3><p class="tag">Python · Data cleaning</p>
 <p>A small, readable script that cleans raw files and loads them, feeding the pipeline above.</p>
-<p class="st"><a href="#">Code on GitHub</a></p></article>
+<p class="find">Cleans space-padded raw files, merges renamed teams, and stops loudly on bad data.</p>
+<p class="st"><a href="#">View on GitHub</a></p></article>
 </div>
 </section>
 
@@ -133,7 +150,7 @@ footer{padding:36px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid
 <h2>Let’s talk</h2>
 <p class="lead">I’m open to data engineering and BI roles, in India or abroad. The quickest way to reach me is email.</p>
 <p><a class="big" href="mailto:juiipeshave@gmail.com">juiipeshave@gmail.com</a></p>
-<p><a href="tel:+917499879049">+91 74998 79049</a> · <a href="#">LinkedIn</a></p>
+<p class="links"><a href="tel:+917499879049">+91 74998 79049</a><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="Jui_Peshave_Resume.pdf">Resume</a></p>
 </section>
 </div>
 <footer><div class="wrap">© 2026 Jui Peshave. Pune, India.</div></footer>
